@@ -1,0 +1,72 @@
+# Project TODO
+
+- [x] Define a curated, cited educational crystal-property dataset and explicit model limitations.
+- [x] Create the guided materials-science workspace shell, navigation, and responsive visual system.
+- [x] Implement target-property selection, crystal metadata, and interactive atom-bond graph inspection.
+- [x] Implement motif and composition explanation views with human-readable interpretation.
+- [x] Implement bounded counterfactual substitutions and coordination edits with transparent surrogate outputs.
+- [x] Implement held-out-family validation, robustness, uncertainty, and chemistry-aware validation notes.
+- [x] Implement an exportable human-readable design-rule report with supporting examples and learning context.
+- [x] Add unit tests for the educational model and report generation.
+- [x] Verify responsive rendering, run the test suite and type checks, and save a delivery checkpoint.
+- [x] Make local graph topology data-driven for octahedral and tetrahedral source records.
+- [x] Add a clearly constrained, instructional coordination-number edit and show its altered local graph.
+- [x] Add a held-out-family domain-abstention test with an explicit split and non-generalization conclusion.
+- [x] Add downloadable Markdown export for the generated design-rule report.
+- [x] Save the final delivery checkpoint for the verified build.
+- [x] Define the custom CIF analysis scope, accepted inputs, data handling, and prediction limitations.
+- [x] Add CIF upload and client-side structural parsing with local coordination and bond-length extraction.
+- [x] Add a rotatable, zoomable 3D atom-bond inspector with accessible atom and bond hover details.
+- [x] Add a side-by-side motif comparison workflow with transparent dielectric-response comparison labels.
+- [x] Add coverage for CIF parsing, motif extraction, and comparison behaviour; re-verify the enhanced workspace.
+- [x] Add keyboard-accessible atom and bond inspection controls with a persistent geometry-details fallback.
+- [x] Define model target, held-out validation protocol, data provenance, and catalogue-scale acceptance criteria.
+- [x] Extend CIF parsing to expand supported symmetry operations and represent fractional occupancy without silently creating deterministic sites.
+- [x] Acquire and prepare a high-volume, source-documented crystal catalogue with efficient search and filtering metadata.
+- [x] Train and evaluate a dielectric-response model with chemistry-aware held-out validation, uncertainty, and out-of-domain safeguards.
+- [x] Integrate source catalogue selection and validated prediction results into the workspace and report generator.
+- [x] Add test coverage, documentation, and responsive verification for the expanded platform.
+- [x] Integrate custom-CIF model outputs into the generated report, including model version, prediction or abstention status, uncertainty, and held-out validation metrics.
+- [x] Extend report export to capture selected JARVIS comparison context and label cross-source contrasts distinctly from like-for-like source descriptors.
+- [x] Save the verified delivery checkpoint for the expanded platform.
+
+- [x] Define phase, orientation, temperature, frequency, measurement-method, sample-form, uncertainty, and provenance fields for the expanded experimental dielectric corpus.
+- [x] Acquire and normalize a larger source-documented experimental dielectric corpus without fabricating measurements.
+- [x] Add qualitative comparability labels and conservative condition-aware DFT-versus-experiment comparison behavior.
+- [x] Integrate corpus filtering, provenance, and normalized-condition displays into the workspace and reports.
+- [x] Add tests, documentation, responsive verification, and a delivery checkpoint for the normalized experimental corpus.
+- [x] Add hover- and focus-accessible tooltips explaining normalized temperature, frequency, and uncertainty calculation methods.
+- [x] Verify tooltip behavior, responsive rendering, tests, and save a checkpoint.
+- [x] Add a subtle visual indicator distinguishing normalized experimental fields from reported raw data.
+- [x] Verify the normalized-field visual treatment, responsive rendering, tests, and save a checkpoint.
+- [x] Add raw-only, normalized-only, and combined view toggle states for experimental evidence cards.
+- [x] Verify toggle behavior, responsive rendering, tests, and save a checkpoint.
+- [x] Add an experimental corpus search field and metadata filters for finding specific evidence records.
+- [x] Expose all matching displayed evidence records and clearly label the sampled corpus scope.
+- [x] Verify corpus search/filter behavior, responsive rendering, tests, and save a checkpoint.
+- [x] Add normalized temperature and frequency numeric range filters to experimental evidence search.
+- [x] Verify numeric range filter behavior, responsive rendering, tests, and save a checkpoint.
+- [x] Add a logarithmic input mode for normalized frequency range filtering.
+- [x] Verify logarithmic frequency filtering, responsive controls, tests, and save a checkpoint.
+- [x] Add one-click common-decade frequency presets to experimental evidence filtering.
+- [x] Verify frequency presets, responsive rendering, tests, and save a checkpoint.
+- [x] Add one-click cryogenic, room-temperature, and high-temperature presets to experimental evidence filtering.
+- [x] Verify temperature presets, responsive rendering, tests, and save a checkpoint.
+- [x] Add combined dielectric measurement protocol presets for synchronized temperature and frequency windows.
+- [x] Verify protocol presets, responsive rendering, tests, and save a checkpoint.
+- [x] Add a synchronized visual indicator for the currently active combined measurement protocol.
+- [x] Verify active protocol feedback, responsive rendering, tests, and save a checkpoint.
+- [x] Add an explicit reset action that clears the active combined protocol and its normalized condition bounds.
+- [x] Verify protocol reset behavior, responsive rendering, tests, and save a checkpoint.
+- [x] Add a temporary Undo action that restores the just-reset protocol and normalized condition bounds.
+- [x] Verify protocol Undo behavior, responsive rendering, tests, and save a checkpoint.
+- [x] Add an accessible success toast confirming a restored measurement protocol after Undo.
+- [x] Verify protocol restoration toast behavior, responsive rendering, tests, and save a checkpoint.
+- [x] Add an Open protocol controls action to the restoration toast with accessible focus transfer.
+- [x] Verify toast-action navigation, responsive rendering, tests, and save a checkpoint.
+- [x] Add a compact restored protocol name, temperature range, and frequency range summary directly to the Undo success toast.
+- [x] Verify toast summary content, responsive rendering, tests, and save a checkpoint.
+- [x] Prepare a clean GitHub-ready source archive with complete documentation and deployment guidance.
+- [x] Validate archive exclusions, startup instructions, tests, and create the downloadable ZIP.
+- [ ] Re-verify that the GitHub-ready archive contains the complete source tree and required documentation while excluding secrets and local artifacts.
+- [ ] Create and upload an explicit archive manifest with the complete source ZIP for direct GitHub handoff.
